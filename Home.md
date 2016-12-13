@@ -1,5 +1,4 @@
 # Welcome to the Waithax-Calculator wiki!
-
 ##**Website: http://waithaxcalc.spencers.website/**
 
 
