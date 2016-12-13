@@ -1,6 +1,6 @@
 # Welcome to the Waithax-Calculator wiki!
 
-**Website: http://waithaxcalc.spencers.website/**
+#**Website: http://waithaxcalc.spencers.website/**
 
 ##v1.5 is now live
 ###- Fixed issues with time increasing instead of decreasing
